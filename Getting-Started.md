@@ -6,7 +6,7 @@ In order to use Obsitica we need to do the following steps:
 * [Find our Habitica User ID and Habitica Token API](https://habitica.fandom.com/wiki/API_Options)
 
 Now we need to do some setting up inside of Obsidian to get the best possible experience:
-* In your current vault, create folder called `Journal`, `journal`, or `JOURNAL`, depending on your preference.
+* In your current vault, create a folder called `Journal`, `journal`, or `JOURNAL`, depending on your preference.
 * now back to the root of the Vault, we create a folder named `TEMPLATES`
 * inside of it we create a file called `journal`
 
