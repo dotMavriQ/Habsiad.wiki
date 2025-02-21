@@ -71,9 +71,16 @@ weight:
 ---
 ### Installing Obsitica (pre-release instructions)
 
-As we are still on a pre-release version of Obsitica, the only way to achieve it is to compile the plugin from the main code by cloning the repository from github, running `npm run build` and then moving the three files that make up the plugin into your hidden plugins folder on your computer. 
+<del>As we are still on a pre-release version of Obsitica, the only way to achieve it is to compile the plugin from the main code by cloning the repository from github, running `npm run build` and then moving the three files that make up the plugin into your hidden plugins folder on your computer.</dev> 
 
-Inside your vault, allow your operating system to view hidden files, then look for the folder inside of your vault named `.obsidian`, inside of this you will find `plugins` and inside of that you will create a folder called `obsitica` where you place the following three files generated with `npm run build` from the cloned repository: `manifest.json`, `main.js` and `styles.css`.
+<del>Inside your vault, allow your operating system to view hidden files, then look for the folder inside of your vault named `.obsidian`, inside of this you will find `plugins` and inside of that you will create a folder called `obsitica` where you place the following three files generated with `npm run build` from the cloned repository: `manifest.json`, `main.js` and `styles.css`.</del>
+
+[Download Version 0.8.6 (Pre-release)](https://github.com/dotMavriQ/Obsitica/releases/tag/0.8.6)
+
+You can now download the pre-release version 0.8.6 of the plugin.
+Simply download it, unzip it and move the contents of the file into `.obsidian` which has a folder called `plugins` ... we should now have a folder named `obsitica` with three files inside.  
+
+
 
 ### Enable and Manage Community Plugins in Obsidian
 
