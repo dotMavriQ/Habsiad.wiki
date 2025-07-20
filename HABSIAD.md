@@ -21,7 +21,7 @@ But that is far from everything that Habsiad allows you to do.
 
 I think it will be easier to explain what Habsiad does in order to better explain what it is.
 
-### In short: 
+### How it works: 
 * Habsiad requires that you have a folder called `JOURNAL` or `Journal` or `journal` in your Vault root in Obsidian.
 * In it you place your TEMPLATED daily journal entries with the following standard: `YYYY-MM-DD.md` (I recommend using [liamcains Calendar plugin](https://github.com/liamcain/obsidian-calendar-plugin) for convenience)  
 * [More specific information about the template and how to get started HERE](https://github.com/dotMavriQ/Habsiad/wiki/Getting-Started)
