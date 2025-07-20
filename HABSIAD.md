@@ -23,7 +23,8 @@ I think it will be easier to explain what Habsiad does in order to better explai
 
 ### How it works: 
 * Habsiad requires that you have a folder called `JOURNAL` or `Journal` or `journal` in your Vault root in Obsidian.
-* In it you place your TEMPLATED daily journal entries with the following standard: `YYYY-MM-DD.md` (I recommend using [liamcains Calendar plugin](https://github.com/liamcain/obsidian-calendar-plugin) for convenience)  
+* In it you place your TEMPLATED daily journal entries with the following standard: `YYYY-MM-DD.md` (I recommend using [liamcains Calendar plugin](https://github.com/liamcain/obsidian-calendar-plugin) for convenience). 
+* _Utilizing the specified template and working within its frame is required to leverage what Habsiad offers._
 * [More specific information about the template and how to get started HERE](https://github.com/dotMavriQ/Habsiad/wiki/Getting-Started)
 
 ### Features: 
@@ -34,7 +35,7 @@ I think it will be easier to explain what Habsiad does in order to better explai
 * With **Frontmatter Glossary** you can sync your Habits & Dailies recorded that day over into Obsidian frontmatter (for graph plotting et. c.). You simply enter the name of your Habits and Dailies into the glossary and it stores in a `.json` inside of Habsiad.
 * You can create so called "Labels" to track occurences of things in your day to allow you to plot progress/results over time.
 * With the **Logs-feature** you can integrate "logs within your daily journal entries" according to your defined needs. Workout logs, Dream logs... sky is the limit!
-* **THE RETROTAGGER** allows you to utilize the stored "Habits & Dailies" and offers a neat UI in order to retroactively enter "Habits & Dailies" at the end of any journal entry. This feature was developed as it is easy to forget to log from Habitica and Habitica does not accurately store dates retroactively. Even if it did this feature also serves to emancipate anyone from "having to need to use Habitica" at all in order to leverage the power of Habsiad! If you're more productivty without the gamification but still enjoy the "achivement based"-format, this is your plugin!
+* **THE RETROTAGGER** allows you to utilize the stored "Habits & Dailies" and offers a neat UI in order to retroactively enter "Habits & Dailies" at the end of any journal entry. This feature was developed as it is easy to forget to log from Habitica and Habitica does not accurately store dates retroactively. Even if it did this feature also serves to emancipate anyone from "having to need to use Habitica" at all in order to leverage the power of Habsiad! If you prefer "productivty without the gamification" but still enjoy the "achivement based"-format, this is your plugin!
 
 ### Optional Features:
 * The optional features can be toggled on or off depending on whether or not they are desired by the user.
