@@ -18,7 +18,7 @@ Now we need to do some setting up inside of Obsidian to get the best possible ex
 <img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/4269eafa-724f-4241-b13a-dffe68c20172">
 
 
-And inside of `TEMPLATE/journal`, we fill it with THIS data:
+And inside of `TEMPLATE/journal`, we fill it with THIS copy for now:
 
 ```markdown
 ---
