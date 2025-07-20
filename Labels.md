@@ -24,3 +24,6 @@ Maybe you want to document indoor temperature or humidity at any given point..[h
 
 > [!IMPORTANT]
 > Yes. It's mock data. You can relax.
+
+> [!TIP]
+> In order to conveniently enter emojis with short notice on PC I use [The Emoji Toolbar plugin created by Oliveryh](https://github.com/oliveryh/obsidian-emoji-toolbar)
