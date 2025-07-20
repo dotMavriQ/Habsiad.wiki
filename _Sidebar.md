@@ -1,0 +1,21 @@
+# Habsiad Wiki
+
+* [[Home]]
+* [[What is Habsiad?]]
+* [[How it Works]]
+
+## Core Features
+* [[Habit & Daily Sync]]
+* [[TODO Sync]]
+* [[Automatic Weekday Update]]
+* [[Data Quality Diagnostics]]
+* [[Frontmatter Glossary]]
+* [[Labels]]
+* [[Logs]]
+* [[Retrotagger]]
+
+## Optional Features
+* [[Steps]]
+* [[Weight]]
+* [[Calories]]
+* [[Alcohol Tracker]]
