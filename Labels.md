@@ -2,7 +2,7 @@
 
 A label is a datapoint used in a bullet-point inside of a journal entry. 
 
-You create a Label like so: 
+You create a Label in your `Reflections` like so: 
 
 ```
 
