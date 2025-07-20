@@ -1,8 +1,10 @@
 # How to get started
 
-In order to use Obsitica we need to do the following steps:
-* [Install Obsidian on your computer](https://obsidian.md/) (mobile will hopefully come when we release 1.0.0 for Obsidian Community Plugins)
-* [Register an account on Habitica](https://habitica.com/register)
+## Requirements:
+**In order to use Habsiad we need to do the following steps:**
+* [Have Obsidian installed on your computer and/or phone](https://obsidian.md/)
+**Needed to leverage integrated support with Habitica:**
+* [Have an account on Habitica](https://habitica.com/register)
 * [Find our Habitica User ID and Habitica Token API](https://habitica.fandom.com/wiki/API_Options)
 
 Now we need to do some setting up inside of Obsidian to get the best possible experience:
