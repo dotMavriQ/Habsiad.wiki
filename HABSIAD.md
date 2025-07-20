@@ -1,4 +1,6 @@
-# Habsiad
+
+<img width="35%" height="35%" alt="image" src="https://github.com/user-attachments/assets/0df7f7b5-6a83-4b95-aeff-73a725f18545" />
+
 
 ## What is Habsiad? 
 Habsiad is a productivity plugin for the [Obsidian](https://obsidian.md/) note-taking application.
