@@ -61,7 +61,7 @@ weight:
 
 <img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/aa07960a-7e6c-4866-bd4f-cb9d592f763a" /> 
 
-Just to be on the safe side, I would recommend pasting all of this into `TEMPLATE/journal` with an external editor just in case a preconfigured setting makes the addition of the frontmatter (what Obsidian calls "properties") not execute properly after having been pasted. 
+Just to be on the safe side, I would recommend pasting all of this into `TEMPLATE/journal` with an external editor just in case a preconfigured setting makes the addition of the frontmatter (what Obsidian calls "properties") not execute properly after having been pasted. **The total contents of the file should be what we pasted from here at this point.**
 
 
 **Ok, let's continue:**
@@ -90,3 +90,13 @@ Just to be on the safe side, I would recommend pasting all of this into `TEMPLAT
 - **Properties in document:** hidden  
 - **Auto‑update internal links:** enabled  
 ---
+
+### Connecting Habitica to Habsiad
+* Go into Obsidian settings
+* Navigate to Community Plugins
+* Navigate to Habsiad Settings
+
+<img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/509424b1-c2f8-41fe-9663-9d4dd7c2ef06" />
+* [Find our Habitica User ID and Habitica Token API](https://habitica.fandom.com/wiki/API_Options)
+* Enter them into these fields
+* Voila! You can now use the commands to "Sync in your Habits & Dailies" into a journal entry as well as sync TODO's 
