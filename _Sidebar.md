@@ -1,6 +1,6 @@
 # Habsiad Wiki
 
-* [[Home]]
+* [[HABSIAD]]
 * [[What is Habsiad?]]
 * [[How it Works]]
 
