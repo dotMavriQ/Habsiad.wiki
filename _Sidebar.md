@@ -1,7 +1,7 @@
 # Habsiad Wiki
 
 * [[HABSIAD]]
-* [[What is Habsiad?]]
+* [What is Habsiad?](https://github.com/dotMavriQ/Habsiad/wiki/HABSIAD#what-is-habsiad)
 * [How it Works](https://github.com/dotMavriQ/Habsiad/wiki/HABSIAD#how-it-works)
 
 ## Core Features
