@@ -1,5 +1,3 @@
-# How to get started
-
 ## Requirements:
 **In order to use Habsiad we need to do the following steps:**
 * [Have Obsidian installed on your computer and/or phone](https://obsidian.md/)
@@ -96,7 +94,9 @@ Just to be on the safe side, I would recommend pasting all of this into `TEMPLAT
 * Navigate to Community Plugins
 * Navigate to Habsiad Settings
 
-<img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/509424b1-c2f8-41fe-9663-9d4dd7c2ef06" />
-* [Find our Habitica User ID and Habitica Token API](https://habitica.fandom.com/wiki/API_Options)
-* Enter them into these fields
+<img width="45%" height="45%" alt="image" src="https://github.com/user-attachments/assets/509424b1-c2f8-41fe-9663-9d4dd7c2ef06" />
+
+
+* [Find your Habitica User ID and Habitica Token API](https://habitica.fandom.com/wiki/API_Options)
+* Enter them into their corresponding fields
 * Voila! You can now use the commands to "Sync in your Habits & Dailies" into a journal entry as well as sync TODO's 
