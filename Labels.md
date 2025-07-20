@@ -14,7 +14,7 @@ This will create the Label 🧇, any time it appears in your journal again will 
 
 ---
 
-Maybe you want to document indoor temperature or humidity at any given point..[how many pickles you've eaten](https://www.youtube.com/shorts/LEznLzu_F5I)...how many times you've gone to the bathroom (or maybe even implementing the bristol scale!💩)... The **Labels** feature has you covered.🤣   
+Maybe you want to document indoor temperature or humidity at any given point..[how many pickles you've eaten](https://www.youtube.com/shorts/LEznLzu_F5I)...how many times you've gone to the bathroom (or maybe even implementing [The Bristol Stool Scale](https://en.wikipedia.org/wiki/Bristol_stool_scale)!💩)... The **Labels** feature has you covered.🤣   
 
 <img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/8e7c832b-bd0b-4570-bb55-8fe656305e2f" />
 
